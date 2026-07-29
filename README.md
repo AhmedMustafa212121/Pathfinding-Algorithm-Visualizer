@@ -1,0 +1,1 @@
+Maze Pathfinder Visualizer is a React + Vite web app that generates a random maze and animates pathfinding using Breadth-First Search (BFS) and Depth-First Search (DFS). It includes interactive controls to refresh the maze and run either algorithm so you can see how each search strategy explores the grid in real time.
